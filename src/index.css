@@ -1,0 +1,135 @@
+@import "@fontsource-variable/archivo/wdth.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy: #0a2540;
+  --color-brand: #004a8c;
+  --color-brand-dark: #003a70;
+  --color-weld: #f58a1f;
+  --color-weld-dark: #dc7710;
+  --color-mist: #eef3f8;
+  --color-ink: #14212e;
+  --color-muted: #51606f;
+  --color-line: #d5dee8;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: #fff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-weld);
+  outline-offset: 3px;
+}
+
+/* Judul: lebar huruf dilebarkan seperti pelat baja */
+.display {
+  font-stretch: 112%;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.heading {
+  font-stretch: 108%;
+  font-weight: 750;
+  letter-spacing: -0.005em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+/* Garis grid halus, bahasa visual dari company profile */
+.grid-paper {
+  background-image:
+    linear-gradient(to right, #e4ebf3 1px, transparent 1px),
+    linear-gradient(to bottom, #e4ebf3 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Potongan miring mengikuti bentuk logo Y */
+.cut-left {
+  clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);
+}
+.cut-tr {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+.parallelogram {
+  clip-path: polygon(22% 0, 100% 0, 78% 100%, 0 100%);
+}
+
+@media (max-width: 1023px) {
+  .cut-left {
+    clip-path: polygon(0 8%, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+/* Satu gerakan terarah saat halaman dimuat */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes wipe {
+  from {
+    clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+  }
+}
+@keyframes swap {
+  from {
+    opacity: 0;
+    transform: scale(1.015);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero-in {
+  animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.hero-photo {
+  animation: wipe 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s both;
+}
+.swap-in {
+  animation: swap 0.35s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-in,
+  .hero-photo,
+  .swap-in {
+    animation: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .panel-photo {
+    clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
