@@ -9,8 +9,6 @@ Website company profile untuk **PT Yohanko Inti Teknika**, perusahaan fabrikasi,
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?logo=vercel&logoColor=white)
 
-![Beranda](docs/screenshots/beranda-desktop.png)
-
 ## Fitur
 
 - **Dwibahasa ID/EN.** Pilihan bahasa tersimpan di browser, dan judul halaman ikut berganti.
@@ -20,16 +18,6 @@ Website company profile untuk **PT Yohanko Inti Teknika**, perusahaan fabrikasi,
 - **Kontak tanpa backend.** Tombol WhatsApp (dengan pesan otomatis per layanan), email, peta Google Maps, dan unduhan company profile PDF.
 - **Ramah akses.** Navigasi keyboard, fokus terlihat, tautan lewati ke konten, dan animasi dimatikan untuk pengguna yang memilih mengurangi gerakan.
 - **SEO dasar.** Meta deskripsi, Open Graph, dan data terstruktur `LocalBusiness`.
-
-## Tangkapan layar
-
-| Layanan | Portofolio |
-| --- | --- |
-| ![Layanan](docs/screenshots/layanan-desktop.png) | ![Portofolio](docs/screenshots/portofolio-lightbox.png) |
-
-| Cara kerja | Ponsel |
-| --- | --- |
-| ![Cara kerja](docs/screenshots/cara-kerja-desktop.png) | <img src="docs/screenshots/beranda-ponsel.png" alt="Beranda di ponsel" width="220"> <img src="docs/screenshots/lightbox-ponsel.png" alt="Lightbox di ponsel" width="220"> |
 
 ## Teknologi
 
