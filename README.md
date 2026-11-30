@@ -20,6 +20,11 @@ npm run build    # hasil produksi di folder dist
 | Logo klien dan logo perusahaan | `public/images/clients/`, `public/images/brand/` |
 | Warna dan font | `src/index.css` (bagian `@theme`) |
 
+| Foto galeri dan kategorinya | `gallery.items` di `src/i18n/content.js` (tambahkan berkas ke `public/images/gallery/`) |
+| Company profile yang bisa diunduh | Ganti `public/files/Company-Profile-Yohanko.pdf` (nama berkas tetap) |
+| Titik peta | `mapEmbedUrl` di `src/config.js` (bisa diganti koordinat) |
+| Gambar pratinjau media sosial | `public/og-image.jpg` (1200x630) |
+
 Email saat ini sementara (`rizkygusti93@gmail.com`). Ganti di `src/config.js` dan di blok JSON-LD pada `index.html` setelah email perusahaan aktif.
 
 ## Deploy ke Vercel (gratis)

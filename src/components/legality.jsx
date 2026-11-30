@@ -13,7 +13,7 @@ function Legality() {
   ];
 
   return (
-    <section id="legality" className="bg-white py-20 lg:py-28">
+    <section id="legality" className="bg-mist py-20 lg:py-28">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-12 lg:px-8">
         <div className="lg:col-span-5">
           <h2 className="heading text-3xl text-navy sm:text-4xl">{l.title}</h2>

@@ -93,7 +93,7 @@ function Navbar() {
         </a>
 
         <nav aria-label="Utama" className="hidden lg:block">
-          <ul className="flex items-center gap-7">
+          <ul className="flex items-center gap-5 xl:gap-7">
             {t.nav.map((item) => (
               <li key={item.id}>
                 <a
@@ -105,7 +105,7 @@ function Navbar() {
                 >
                   {item.label}
                   <span
-                    className={`absolute inset-x-0 -bottom-0.5 h-0.75 bg-weld transition-transform origin-left ${
+                    className={`absolute inset-x-0 -bottom-0.5 h-[3px] bg-weld transition-transform origin-left ${
                       active === item.id ? "scale-x-100" : "scale-x-0"
                     }`}
                   />
@@ -121,7 +121,7 @@ function Navbar() {
             href={waLink(t.contact.whatsappMessage)}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden bg-weld px-4 py-2 text-sm font-semibold text-navy transition-colors hover:bg-weld-dark sm:inline-block"
+            className="hidden bg-weld px-4 py-2 text-sm font-semibold text-navy transition-colors hover:bg-weld-dark xl:inline-block"
           >
             {t.ui.contactUs}
           </a>

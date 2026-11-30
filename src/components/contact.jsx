@@ -1,6 +1,7 @@
 import { Mail, MapPin, MessageCircle } from "lucide-react";
 import { useLang } from "../i18n/useLang";
 import { company, mailLink, waLink } from "../config";
+import DownloadLink from "./downloadlink";
 
 function Contact() {
   const { t } = useLang();
@@ -31,6 +32,10 @@ function Contact() {
               {c.email}
             </a>
           </div>
+
+          <p className="mt-6">
+            <DownloadLink className="text-white/90 hover:text-weld">{c.download}</DownloadLink>
+          </p>
         </div>
 
         <dl className="space-y-7 lg:col-span-6 lg:pl-10">
@@ -66,6 +71,16 @@ function Contact() {
             </div>
           </div>
         </dl>
+      </div>
+
+      <div className="mx-auto mt-14 max-w-7xl px-5 lg:px-8">
+        <iframe
+          title={c.mapTitle}
+          src={company.mapEmbedUrl}
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          className="h-72 w-full border-0 bg-white/10 sm:h-96"
+        />
       </div>
     </section>
   );

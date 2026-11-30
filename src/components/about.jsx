@@ -1,4 +1,5 @@
 import { useLang } from "../i18n/useLang";
+import DownloadLink from "./downloadlink";
 
 function About() {
   const { t } = useLang();
@@ -14,6 +15,9 @@ function About() {
               <p key={p}>{p}</p>
             ))}
           </div>
+          <p className="mt-6">
+            <DownloadLink className="text-brand hover:text-brand-dark">{a.download}</DownloadLink>
+          </p>
         </div>
 
         <div className="lg:col-span-7">

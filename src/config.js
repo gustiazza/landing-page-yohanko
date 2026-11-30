@@ -17,6 +17,14 @@ export const company = {
       "PT Yohanko Inti Teknika, Jl. Roda Pembangunan, Nanggewer, Cibinong, Bogor"
     ),
   nib: "1209240119897",
+  profile: {
+    file: "/files/Company-Profile-Yohanko.pdf",
+    downloadName: "Company-Profile-PT-Yohanko-Inti-Teknika.pdf",
+  },
+  // Peta tanpa API key. Jika pin kurang tepat, ganti query dengan koordinat, mis. "-6.4xxxx,106.8xxxx".
+  mapEmbedUrl:
+    "https://www.google.com/maps?output=embed&q=" +
+    encodeURIComponent("Jl. Roda Pembangunan, Nanggewer, Cibinong, Kab. Bogor 16912"),
   nibIssued: { id: "12 September 2024", en: "12 September 2024" },
 };
 

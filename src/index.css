@@ -117,7 +117,25 @@ img {
   animation: swap 0.35s ease-out both;
 }
 
+.step {
+  opacity: 0;
+}
+.step.is-in {
+  animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: calc(var(--i) * 130ms);
+}
+
+dialog::backdrop {
+  backdrop-filter: blur(2px);
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .step {
+    opacity: 1;
+  }
+  .step.is-in {
+    animation: none;
+  }
   html {
     scroll-behavior: auto;
   }
