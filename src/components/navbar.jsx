@@ -105,7 +105,7 @@ function Navbar() {
                 >
                   {item.label}
                   <span
-                    className={`absolute inset-x-0 -bottom-0.5 h-[3px] bg-weld transition-transform origin-left ${
+                    className={`absolute inset-x-0 -bottom-0.5 h-0.75 bg-weld transition-transform origin-left ${
                       active === item.id ? "scale-x-100" : "scale-x-0"
                     }`}
                   />

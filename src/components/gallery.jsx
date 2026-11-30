@@ -53,7 +53,7 @@ function Gallery() {
                 type="button"
                 onClick={() => setOpen(i)}
                 aria-label={`${g.open}: ${it.alt}`}
-                className="block aspect-[4/3] w-full overflow-hidden border-b-4 border-transparent bg-mist transition-colors hover:border-weld focus-visible:border-weld"
+                className="block aspect-4/3 w-full overflow-hidden border-b-4 border-transparent bg-mist transition-colors hover:border-weld focus-visible:border-weld"
               >
                 <img
                   src={it.src}

@@ -18,7 +18,7 @@ function Process() {
             <li
               key={s.title}
               style={{ "--i": i }}
-              className={`step ${seen ? "is-in" : ""} relative pl-16 before:absolute before:bottom-[-2rem] before:left-5 before:top-11 before:w-0.5 before:bg-line last:before:hidden lg:pl-0 lg:pt-16 lg:before:hidden lg:after:absolute lg:after:-right-8 lg:after:left-12 lg:after:top-5 lg:after:h-0.5 lg:after:bg-line last:lg:after:hidden`}
+              className={`step ${seen ? "is-in" : ""} relative pl-16 before:absolute before:-bottom-8 before:left-5 before:top-11 before:w-0.5 before:bg-line last:before:hidden lg:pl-0 lg:pt-16 lg:before:hidden lg:after:absolute lg:after:-right-8 lg:after:left-12 lg:after:top-5 lg:after:h-0.5 lg:after:bg-line last:lg:after:hidden`}
             >
               <span className="heading absolute left-0 top-0 flex h-11 w-11 items-center justify-center border-b-4 border-weld bg-navy text-lg text-white">
                 {i + 1}
