@@ -5,26 +5,19 @@ export const company = {
   name: "PT Yohanko Inti Teknika",
   shortName: "Yohanko Inti Teknika",
   // Format internasional tanpa tanda + (untuk tautan wa.me)
-  whatsapp: "6289516794593",
-  whatsappDisplay: "0895 1679 4593",
-  // Email sementara. Ganti ke info@yohankointiteknika.com setelah domain aktif.
-  email: "rizkygusti93@gmail.com",
+  whatsapp: "628973342421",
+  whatsappDisplay: "0897 3342 421",
+  email: "yohankointiteknika@gmail.com",
   address:
     "Jl. Roda Pembangunan RT 07/RW 08 No. 196, Kel. Nanggewer, Kec. Cibinong, Kab. Bogor 16912",
-  mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent(
-      "PT Yohanko Inti Teknika, Jl. Roda Pembangunan, Nanggewer, Cibinong, Bogor"
-    ),
+  mapsUrl: "https://maps.app.goo.gl/tTk1zr14APzzvNWo6",
   nib: "1209240119897",
   profile: {
     file: "/files/Company-Profile-Yohanko.pdf",
     downloadName: "Company-Profile-PT-Yohanko-Inti-Teknika.pdf",
   },
-  // Peta tanpa API key. Jika pin kurang tepat, ganti query dengan koordinat, mis. "-6.4xxxx,106.8xxxx".
-  mapEmbedUrl:
-    "https://www.google.com/maps?output=embed&q=" +
-    encodeURIComponent("Jl. Roda Pembangunan, Nanggewer, Cibinong, Kab. Bogor 16912"),
+  // Peta tanpa API key, memakai koordinat kantor (6°30'45.8"S 106°49'34.9"E).
+  mapEmbedUrl: "https://www.google.com/maps?output=embed&q=-6.512722,106.826361&z=17",
   nibIssued: { id: "12 September 2024", en: "12 September 2024" },
 };
 

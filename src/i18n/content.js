@@ -82,10 +82,10 @@ export const content = {
         },
         {
           id: "conveyor",
-          title: "Conveyor belt",
+          title: "Conveyor",
           desc: "Jalur conveyor untuk memindahkan barang antar titik produksi atau pengemasan, disesuaikan dengan layout lokasi.",
           img: img("conveyor-belt"),
-          alt: "Jalur conveyor belt yang membawa kardus",
+          alt: "Jalur conveyor yang membawa kardus",
         },
         {
           id: "piping",
@@ -277,7 +277,7 @@ export const content = {
         },
         {
           id: "conveyor",
-          title: "Conveyor belts",
+          title: "Conveyor",
           desc: "Conveyor lines that move goods between production or packing points, fitted to the site layout.",
           img: img("conveyor-belt"),
           alt: "Conveyor line carrying cardboard boxes",

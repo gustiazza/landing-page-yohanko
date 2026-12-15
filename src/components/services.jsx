@@ -6,7 +6,7 @@ function Panel({ item, ask, message }) {
   const isCollage = item.id === "tank";
   return (
     <div key={item.id} className="swap-in">
-      <div className="aspect-[4/3] w-full overflow-hidden bg-white panel-photo lg:aspect-[16/10]">
+      <div className="aspect-4/3 w-full overflow-hidden bg-white panel-photo lg:aspect-16/10">
         <img
           src={item.img}
           alt={item.alt}
