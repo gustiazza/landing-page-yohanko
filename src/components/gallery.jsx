@@ -8,7 +8,8 @@ function Gallery() {
   const [filter, setFilter] = useState("all");
   const [open, setOpen] = useState(null);
 
-  const catLabel = (id) => t.services.items.find((s) => s.id === id)?.title ?? id;
+  const catLabel = (id) =>
+    t.services.items.find((s) => s.id === id)?.title ?? g.categories?.[id] ?? id;
   const cats = [...new Set(g.items.map((i) => i.cat))];
   const shown = filter === "all" ? g.items : g.items.filter((i) => i.cat === filter);
 
@@ -60,7 +61,8 @@ function Gallery() {
                   alt={it.alt}
                   loading="lazy"
                   decoding="async"
-                  className="h-full w-full object-cover"
+                  style={{ objectPosition: it.pos }}
+                  className={`h-full w-full ${it.fit === "contain" ? "bg-white object-contain" : "object-cover"}`}
                 />
               </button>
             </li>

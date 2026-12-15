@@ -18,6 +18,18 @@ function About() {
           <p className="mt-6">
             <DownloadLink className="text-brand hover:text-brand-dark">{a.download}</DownloadLink>
           </p>
+          <figure className="mt-8">
+            <img
+              src={a.image.src}
+              alt={a.image.alt}
+              width="1400"
+              height="1038"
+              loading="lazy"
+              decoding="async"
+              className="aspect-4/3 w-full border-b-4 border-weld object-cover"
+            />
+            <figcaption className="mt-2 text-sm text-muted">{a.image.caption}</figcaption>
+          </figure>
         </div>
 
         <div className="lg:col-span-7">

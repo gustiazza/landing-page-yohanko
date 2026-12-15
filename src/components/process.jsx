@@ -28,6 +28,20 @@ function Process() {
             </li>
           ))}
         </ol>
+        <figure className="mt-14 border border-line bg-white">
+          <img
+            src={p.design.src}
+            alt={p.design.alt}
+            width="1600"
+            height="628"
+            loading="lazy"
+            decoding="async"
+            className="mx-auto w-full max-w-4xl"
+          />
+          <figcaption className="border-t border-line px-5 py-3 text-sm text-muted">
+            {p.design.caption}
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

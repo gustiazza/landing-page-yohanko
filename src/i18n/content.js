@@ -23,7 +23,7 @@ export const content = {
     ],
     hero: {
       title: "Fabrikasi, piping, dan konstruksi industri dalam satu mitra",
-      lead: "Tangki stainless, platform besi, conveyor, piping, konstruksi baja dan beton. Dikerjakan sesuai order oleh tim di Cibinong, Bogor.",
+      lead: "Tangki stainless, platform besi, conveyor, piping, konstruksi baja dan beton, serta instalasi safety. Dikerjakan sesuai order oleh tim di Cibinong, Bogor.",
       cta1: "Minta penawaran",
       cta2: "Lihat layanan",
       ctaMessage:
@@ -33,8 +33,8 @@ export const content = {
         "Kualitas dan keamanan lebih dulu",
         "Metode kerja yang terus diperbarui",
       ],
-      caption: "Platform dan lantai besi",
-      imageAlt: "Platform dan lantai besi di area produksi",
+      caption: "Perbaikan tangki air",
+      imageAlt: "Tangki baja abu-abu dengan sambungan pipa dan flensa di atap gedung",
     },
     about: {
       title: "Perusahaan teknik yang mengerjakan banyak jenis pekerjaan",
@@ -43,6 +43,11 @@ export const content = {
         "Selain mengerjakan pesanan, kami memberi masukan teknis supaya hasilnya cocok dengan kebutuhan di lapangan.",
       ],
       download: "Unduh company profile (PDF, 1,3 MB)",
+      image: {
+        src: "/images/projects/tool-box-meeting.webp",
+        alt: "Tim Yohanko berseragam merah mengadakan tool box meeting di area pabrik",
+        caption: "Tool box meeting sebelum pekerjaan dimulai",
+      },
       visionTitle: "Visi",
       vision:
         "Menjadi perusahaan multifungsi terbaik yang memberikan pelayanan maksimal terhadap seluruh pekerjaan.",
@@ -56,7 +61,7 @@ export const content = {
     },
     services: {
       title: "Layanan",
-      intro: "Enam jenis pekerjaan. Pilih salah satu untuk melihat contohnya.",
+      intro: "Tujuh jenis pekerjaan. Pilih salah satu untuk melihat contohnya.",
       ask: "Tanyakan layanan ini",
       askMessage: (name) =>
         `Halo PT Yohanko Inti Teknika, saya ingin bertanya tentang layanan ${name}.`,
@@ -103,6 +108,13 @@ export const content = {
           img: img("konstruksi-beton"),
           alt: "Pekerja memasang tulangan beton di lokasi proyek",
         },
+        {
+          id: "safety",
+          title: "Instalasi safety",
+          desc: "Pemasangan body harness, angkur safety, dan SRL, serta pembuatan perlengkapan keselamatan seperti kotak safety check mesin.",
+          img: "/images/projects/safety-angkur.webp",
+          alt: "Pekerja berhelm dan body harness memasang angkur safety di plafon",
+        },
       ],
     },
     gallery: {
@@ -114,14 +126,22 @@ export const content = {
       prev: "Foto sebelumnya",
       next: "Foto berikutnya",
       counter: (i, n) => `${i} dari ${n}`,
+      categories: { design: "Desain 3D" },
       items: [
+        { cat: "tank", src: "/images/projects/repairing-water-tank.webp", alt: "Perbaikan tangki air" },
+        { cat: "safety", src: "/images/projects/tool-box-meeting.webp", alt: "Tool box meeting" },
+        { cat: "safety", src: "/images/projects/safety-srl-laystall.webp", alt: "Instalasi safety SRL Laystall", pos: "50% 62%" },
+        { cat: "conveyor", src: "/images/projects/instalasi-conveyor.webp", alt: "Instalasi conveyor", pos: "50% 70%" },
+        { cat: "safety", src: "/images/projects/safety-angkur.webp", alt: "Pemasangan angkur safety" },
+        { cat: "safety", src: "/images/projects/safety-body-harness.webp", alt: "Pemasangan safety body harness", pos: "50% 40%" },
+        { cat: "safety", src: "/images/projects/pre-used-safety-check.webp", alt: "Pembuatan pre-used machine safety check", pos: "50% 40%" },
+        { cat: "design", src: "/images/projects/desain-3d-platform.webp", alt: "Desain 3D platform dengan pagar pipa SST 2 inci dan rangka hollow 50x50x1,5", fit: "contain" },
+        { cat: "platform", src: "/images/services/platform-besi.webp", alt: "Platform dan lantai besi di dalam pabrik" },
         { cat: "tank", src: "/images/gallery/tangki-1.webp", alt: "Tangki stainless tampak samping" },
         { cat: "tank", src: "/images/gallery/tangki-2.webp", alt: "Tangki stainless dengan motor pengaduk" },
         { cat: "tank", src: "/images/gallery/tangki-3.webp", alt: "Motor pengaduk di tutup tangki" },
         { cat: "tank", src: "/images/gallery/tangki-4.webp", alt: "Bagian dalam tangki dengan bilah pengaduk" },
         { cat: "tank", src: "/images/gallery/tangki-5.webp", alt: "Kaki penyangga tangki dilihat dari bawah" },
-        { cat: "platform", src: "/images/services/platform-besi.webp", alt: "Platform dan lantai besi di dalam pabrik" },
-        { cat: "conveyor", src: "/images/services/conveyor-belt.webp", alt: "Jalur conveyor belt yang membawa kardus" },
         { cat: "piping", src: "/images/services/piping.webp", alt: "Jalur pipa biru dengan pompa di area industri" },
         { cat: "steel", src: "/images/services/konstruksi-baja.webp", alt: "Rangka baja bangunan yang sedang dikerjakan" },
         { cat: "concrete", src: "/images/services/konstruksi-beton.webp", alt: "Pekerja memasang tulangan beton di lokasi proyek" },
@@ -137,6 +157,11 @@ export const content = {
         { title: "Pemasangan", desc: "Hasil dipasang di lokasi Anda." },
         { title: "Serah terima", desc: "Pekerjaan diperiksa bersama sebelum diserahkan." },
       ],
+      design: {
+        src: "/images/projects/desain-3d-platform.webp",
+        alt: "Gambar desain 3D platform dengan pagar pipa dan tangga",
+        caption: "Contoh gambar desain 3D platform: pagar pipa SST 2 inci dan rangka hollow 50x50x1,5.",
+      },
     },
     clients: {
       title: "Klien kami",
@@ -193,7 +218,7 @@ export const content = {
     ],
     hero: {
       title: "Fabrication, piping, and industrial construction with one partner",
-      lead: "Stainless steel tanks, steel platforms, conveyors, piping, steel and concrete construction. Built to order by our team in Cibinong, Bogor.",
+      lead: "Stainless steel tanks, steel platforms, conveyors, piping, steel and concrete construction, and safety installation. Built to order by our team in Cibinong, Bogor.",
       cta1: "Request a quote",
       cta2: "See services",
       ctaMessage:
@@ -203,8 +228,8 @@ export const content = {
         "Quality and safety come first",
         "Work methods that keep improving",
       ],
-      caption: "Steel platform and flooring",
-      imageAlt: "Steel platform and flooring inside a production area",
+      caption: "Water tank repair",
+      imageAlt: "Grey steel tank with pipe connections and flanges on a building roof",
     },
     about: {
       title: "An engineering company that handles many kinds of work",
@@ -213,6 +238,11 @@ export const content = {
         "Besides building to order, we give technical input so the result fits what is needed on site.",
       ],
       download: "Download company profile (PDF, 1.3 MB, in Indonesian)",
+      image: {
+        src: "/images/projects/tool-box-meeting.webp",
+        alt: "Yohanko team in red uniforms holding a tool box meeting outside a factory",
+        caption: "Tool box meeting before work starts",
+      },
       visionTitle: "Vision",
       vision:
         "To be the best multifunction company, giving maximum service on every job.",
@@ -226,7 +256,7 @@ export const content = {
     },
     services: {
       title: "Services",
-      intro: "Six kinds of work. Pick one to see an example.",
+      intro: "Seven kinds of work. Pick one to see an example.",
       ask: "Ask about this service",
       askMessage: (name) =>
         `Hello PT Yohanko Inti Teknika, I would like to ask about your ${name} service.`,
@@ -273,6 +303,13 @@ export const content = {
           img: img("konstruksi-beton"),
           alt: "Workers placing reinforcement bars at a project site",
         },
+        {
+          id: "safety",
+          title: "Safety installation",
+          desc: "Installation of body harnesses, safety anchors, and SRL lifelines, plus safety equipment such as machine safety check boxes.",
+          img: "/images/projects/safety-angkur.webp",
+          alt: "Worker in a helmet and body harness installing a safety anchor on the ceiling",
+        },
       ],
     },
     gallery: {
@@ -284,14 +321,22 @@ export const content = {
       prev: "Previous photo",
       next: "Next photo",
       counter: (i, n) => `${i} of ${n}`,
+      categories: { design: "3D design" },
       items: [
+        { cat: "tank", src: "/images/projects/repairing-water-tank.webp", alt: "Water tank repair" },
+        { cat: "safety", src: "/images/projects/tool-box-meeting.webp", alt: "Tool box meeting" },
+        { cat: "safety", src: "/images/projects/safety-srl-laystall.webp", alt: "Safety SRL installation (Laystall)", pos: "50% 62%" },
+        { cat: "conveyor", src: "/images/projects/instalasi-conveyor.webp", alt: "Conveyor installation", pos: "50% 70%" },
+        { cat: "safety", src: "/images/projects/safety-angkur.webp", alt: "Safety anchor installation" },
+        { cat: "safety", src: "/images/projects/safety-body-harness.webp", alt: "Safety body harness fitting", pos: "50% 40%" },
+        { cat: "safety", src: "/images/projects/pre-used-safety-check.webp", alt: "Pre-used machine safety check box fabrication", pos: "50% 40%" },
+        { cat: "design", src: "/images/projects/desain-3d-platform.webp", alt: "3D design of a platform with 2-inch SST pipe railing and 50x50x1.5 hollow frame", fit: "contain" },
+        { cat: "platform", src: "/images/services/platform-besi.webp", alt: "Steel platform and flooring inside a factory" },
         { cat: "tank", src: "/images/gallery/tangki-1.webp", alt: "Stainless steel tank, side view" },
         { cat: "tank", src: "/images/gallery/tangki-2.webp", alt: "Stainless steel tank with agitator motor" },
         { cat: "tank", src: "/images/gallery/tangki-3.webp", alt: "Agitator motor on the tank lid" },
         { cat: "tank", src: "/images/gallery/tangki-4.webp", alt: "Inside of a tank with agitator blades" },
         { cat: "tank", src: "/images/gallery/tangki-5.webp", alt: "Tank support legs seen from below" },
-        { cat: "platform", src: "/images/services/platform-besi.webp", alt: "Steel platform and flooring inside a factory" },
-        { cat: "conveyor", src: "/images/services/conveyor-belt.webp", alt: "Conveyor line carrying cardboard boxes" },
         { cat: "piping", src: "/images/services/piping.webp", alt: "Blue pipework with a pump in an industrial area" },
         { cat: "steel", src: "/images/services/konstruksi-baja.webp", alt: "Steel building frame under construction" },
         { cat: "concrete", src: "/images/services/konstruksi-beton.webp", alt: "Workers placing reinforcement bars at a project site" },
@@ -307,6 +352,11 @@ export const content = {
         { title: "Installation", desc: "The result is installed at your site." },
         { title: "Handover", desc: "We inspect the work with you before handing it over." },
       ],
+      design: {
+        src: "/images/projects/desain-3d-platform.webp",
+        alt: "3D design drawing of a platform with pipe railing and stairs",
+        caption: "Sample 3D design drawing of a platform: 2-inch SST pipe railing and 50x50x1.5 hollow frame.",
+      },
     },
     clients: {
       title: "Our clients",

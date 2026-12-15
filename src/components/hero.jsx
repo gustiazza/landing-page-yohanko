@@ -9,7 +9,7 @@ function Hero() {
     <section id="home" className="relative overflow-hidden pt-16">
       <div
         aria-hidden="true"
-        className="grid-paper absolute inset-0 [mask-image:linear-gradient(to_bottom,black_55%,transparent)]"
+        className="grid-paper absolute inset-0 mask-[linear-gradient(to_bottom,black_55%,transparent)]"
       />
 
       <div className="relative mx-auto grid min-h-[calc(100svh-4rem)] max-w-7xl items-center gap-10 px-5 py-12 lg:grid-cols-12 lg:gap-6 lg:px-8">
@@ -60,12 +60,12 @@ function Hero() {
         </div>
 
         <figure className="relative lg:col-span-6">
-          <div className="hero-photo cut-left aspect-[5/4] w-full overflow-hidden bg-mist lg:aspect-[4/4.1]">
+          <div className="hero-photo cut-left aspect-5/4 w-full overflow-hidden bg-mist lg:aspect-[4/4.1]">
             <img
-              src="/images/services/platform-besi.webp"
+              src="/images/projects/repairing-water-tank.webp"
               alt={h.imageAlt}
-              width="1000"
-              height="636"
+              width="1400"
+              height="1054"
               fetchPriority="high"
               className="h-full w-full object-cover"
             />
